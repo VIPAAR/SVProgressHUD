@@ -39,8 +39,7 @@ let package = Package(
             cSettings: [
                 .headerSearchPath("include"),
                 .define("SVProgressHUD_SPM", to: "1"),
-                .define("SV_APP_EXTENSIONS", .when(platforms: [.iOS, .visionOS])),
-                .unsafeFlags(["-fmodules"], .when(platforms: [.iOS, .visionOS]))
+                .define("SV_APP_EXTENSIONS", .when(platforms: [.iOS, .visionOS]))
             ],
             linkerSettings: [
                 .linkedFramework("QuartzCore"),
